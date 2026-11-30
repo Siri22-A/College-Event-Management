@@ -8,3 +8,4 @@ This project is designed to manage college events, student registrations, and ev
 
 It helps organize upcoming events and maintain student registration details efficiently.
 
+Development Team: College Event Management Project Team
